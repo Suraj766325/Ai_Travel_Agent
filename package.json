@@ -1,0 +1,11 @@
+{
+  "name": "railmind-travel-agent",
+  "version": "1.0.0",
+  "description": "AI-Powered Indian Travel Agent - Full Stack",
+  "private": true,
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "start:backend": "cd backend && npm run dev",
+    "start:frontend": "cd frontend && npm start"
+  }
+}
